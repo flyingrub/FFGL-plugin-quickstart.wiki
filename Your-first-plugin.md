@@ -39,7 +39,7 @@ Copy paste this in `SolidColor.cpp`
 
 static PluginInstance p = Source::createPlugin< SolidColor >( {
 	"SC01",            // plugin unique ID
-	"Creation Silexars"// Plugin name
+	"My SolidColor" // Plugin name
 } );
 
 static const std::string fshader = R"(
