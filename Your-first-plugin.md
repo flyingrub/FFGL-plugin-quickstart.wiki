@@ -61,5 +61,8 @@ SolidColor::~SolidColor()
 ```
 ## Start to understand how the framework works
 You can see in the code above that we create a class representing our plugin. This one extends from the Source class as we are creating a source, but we can also extends from Mixer or Effect to create the appropriate kind of plugin. Those classes extends from the Plugin class that is where most of the magic happens.
-Each plugin need to at least provide a fragment shader, here it will just set the pixel color to the value of the variable `color`. As you can see in the constructor of the SolidColor class, we set the fragment shader and declare a new parameter named `color`. The Plugin class keeps track of all the parameters, it will add to the fragment shader the uniform variable declaration and send the value of it to the shader before each render call. It also takes care of telling Resolume that we have a Hue Color Param, Resolume will then know it needs to display a colorpicker.
+
+Each plugin need to at least provide a fragment shader, here it will just set the pixel color to the value of the variable `color`. As you can see in the constructor of the SolidColor class, we set the fragment shader and declare a new parameter named also named `color`.
+
+The Plugin class keeps track of all the parameters, it will add to the fragment shader the uniform variable declaration and send the value of it to the shader before each render call. It also takes care of telling Resolume that we have a Hue Color Param, Resolume will then know it needs to display a colorpicker.
 
