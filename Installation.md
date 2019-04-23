@@ -1,6 +1,5 @@
 # Installation
 ## Clone the project
-The first things to do is to clone the project.
 ```
 git clone https://github.com/flyingrub/scdl.git
 ```
