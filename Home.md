@@ -33,7 +33,3 @@ You need to restart Resolume only so that it can detect new plugin. You can rebu
 5. Remove the plugin from the composition
 6. Recompile the plugin
 7. Go to step 3.
-
-
-### Create a new project
-
