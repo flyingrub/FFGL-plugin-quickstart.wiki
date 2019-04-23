@@ -57,5 +57,8 @@ SolidColor::SolidColor()
 
 SolidColor::~SolidColor()
 {
+}
 ```
+## Start to understand how the framework works
+You can see in the code above that we create a class representing our plugin. This one extends from the Source class as we are creating a source, but we can also extends from Mixer or Effect to create the appropriate kind of plugin. Those classes extends from the Plugin class that is where most of the magic happens.
 
