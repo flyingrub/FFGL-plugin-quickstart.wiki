@@ -38,7 +38,7 @@ Copy paste this in `SolidColor.cpp`
 #include "SolidColor.h"
 
 static PluginInstance p = Source::createPlugin< SolidColor >( {
-	"SC01",            // plugin unique ID
+	"SC01",         // plugin unique ID
 	"My SolidColor" // Plugin name
 } );
 
