@@ -35,7 +35,7 @@ public:
 ```
 Copy paste this in `SolidColor.cpp`
 ```
-#include "SolidColor .h"
+#include "SolidColor.h"
 
 static PluginInstance p = Source::createPlugin< SolidColor >( {
 	"SC01",            // plugin unique ID
@@ -49,13 +49,13 @@ void main()
 }
 )";
 
-CreationSilexars::CreationSilexars()
+SolidColor::SolidColor()
 {
 	setFragmentShader( fshader );
 	addHueColorParam( "color" );
 }
 
-CreationSilexars::~CreationSilexars()
+SolidColor::~SolidColor()
 {
 ```
 
