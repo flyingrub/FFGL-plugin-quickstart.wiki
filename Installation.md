@@ -7,7 +7,7 @@ git clone https://github.com/flyingrub/scdl.git
 If you don't know anything about git the simplest way is to download and unzip [this](https://github.com/flyingrub/FFGL-plugin-quickstart/archive/master.zip) archive.
 
 ## Install Visual Studio
-To be able to compile this project and write your own plugin you need to have visual studio installed on your computer. You can download the latest version [here](https://visualstudio.microsoft.com/vs/).
+To be able to compile this project and write your own plugin you need to have visual studio installed on your computer. You can download the latest version [here](https://visualstudio.microsoft.com/vs/). You also need the windows SDK to be able to compile FFGL Plugin. The Visual Studio Installer allows to install it for you, you only have to tick the box next to it in the "Individual components" section just before the installation.
 
 ## Build the projects
 Once VS (Visual Studio) is installed, just open the folder where you downloaded this repository and double click on `FFGL Plugin.sln`. This file represent what VS call a "Solution", which is basically just a container for projects. As of now, you can find 12 projects in it, one for each of the example plugins you can find on this repository.
