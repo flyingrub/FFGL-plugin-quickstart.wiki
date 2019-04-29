@@ -27,7 +27,8 @@ uniform float phase;       // The current phase position in a 4 beat represented
 
 ### Source
 ```
-in vec2 i_uv; // A value going from (0,0) for the top left corner to (1,1) for the bottom one
+// A value going from (0,0) for the top left corner to (1,1) for the bottom one
+in vec2 i_uv;
 ```
 
 ### Effect
