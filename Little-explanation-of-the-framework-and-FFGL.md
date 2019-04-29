@@ -10,7 +10,8 @@ if( !shader.Compile( vertexShaderCode, fragmentShaderCode ) )
 so that you will always be warned if your shader doesn't compile.
 
 ## Default uniform provided
-The Plugin class will always take care to send the following uniform to your shader :
+### Plugin
+The Plugin class will always take care to send the following uniforms to your shader :
 ```
 uniform vec2 resolution;   // The screen resolution in pixel
 uniform float time;        // The time in second since the application started
@@ -22,4 +23,28 @@ uniform float audioMed;    // The medium audio volume (200-2000Hz)
 uniform float audioHigh;   // The high audio volume (2000-20000Hz)
 uniform float bpm;         // The current bpm set in resolume
 uniform float phase;       // The current phase position in a 4 beat represented as a float from 0 to 1 (0 is the first beat, 0.25 the second one, ect...)
+```
+
+### Source
+```
+in vec2 i_uv; // A value going from (0,0) for the top left corner to (1,1) for the bottom one
+```
+
+### Effect
+```
+// A value going from (0,0) for the top left corner to (1,1) for the bottom one
+in vec2 i_uv;
+// A sampler2D reprensenting the current frame as a texture.
+// You can access its value for the current pixel like thanks to the `texture()` function, example `texture( inputTexture, i_uv )`
+uniform sampler2D inputTexture;
+```
+
+### Mixer
+The value for the mixer are similar as above but he gets two input texture.
+```
+uniform sampler2D textureDest;
+uniform sampler2D textureSrc;
+
+in vec2 i_uv_dest;
+in vec2 i_uv_src;
 ```
