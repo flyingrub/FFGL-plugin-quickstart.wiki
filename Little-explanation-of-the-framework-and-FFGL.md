@@ -10,8 +10,8 @@ if( !shader.Compile( vertexShaderCode, fragmentShaderCode ) )
 so that you will always be warned if your shader doesn't compile.
 
 ## Default uniform provided
-```
 The Plugin class will always take care to send the following uniform to your shader :
+```
 uniform vec2 resolution;   // The screen resolution in pixel
 uniform float time;        // The time in second since the application started
 uniform float deltaTime;   // The time elapsed since the last render call
