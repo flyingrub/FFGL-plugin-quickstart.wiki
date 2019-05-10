@@ -16,7 +16,7 @@ The Plugin class will always take care to send the following uniforms to your sh
 uniform vec2 resolution;   // The screen resolution in pixel
 uniform float time;        // The time in second since the application started
 uniform float deltaTime;   // The time elapsed since the last render call
-uniform int frame;         // The number of frame rendered since the begining
+uniform int frame;         // The number of frame rendered since the beginning
 uniform float audioVolume; // The global audio volume
 uniform float audioBass;   // The bass audio volume (20-200Hz)
 uniform float audioMed;    // The medium audio volume (200-2000Hz)
@@ -35,7 +35,7 @@ in vec2 i_uv;
 ```
 // A value going from (0,0) for the top left corner to (1,1) for the bottom one
 in vec2 i_uv;
-// A sampler2D reprensenting the current frame as a texture.
+// A sampler2D representing the current frame as a texture.
 // You can access its value for the current pixel like thanks to the `texture()` function, example `texture( inputTexture, i_uv )`
 uniform sampler2D inputTexture;
 ```
