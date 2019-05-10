@@ -10,10 +10,10 @@ You remember that `FFGL Plugin.sln` corresponds to the solution containing all o
 4. Delete the line that looks like this : `<ProjectGuid>{FC65EF1A-9029-40B9-B703-F1A8F563D458}</ProjectGuid>`
 5. Replace `Add` by `SolidColor` in those lines : 
 ```
-    <ClCompile Include="src\examples\Add.cpp" />
-    <ClInclude Include="src\examples\Add.h" />
+    <ClCompile Include="..\..\source\plugins\Add\Add.cpp" />
+    <ClInclude Include="..\..\source\plugins\Add\Add.h" />
 ```
-5. Create two files named `SolidColor.cpp` and `SolidColor.h` in `src/examples` that will hold your plugin's code.
+5. Create two files named `SolidColor.cpp` and `SolidColor.h` in `source/plugins/SolidColor` that will hold your plugin's code.
 
 ## Add your project to the solution
 1. Open the `FFGL Plugin.sln` file
@@ -25,7 +25,7 @@ You remember that `FFGL Plugin.sln` corresponds to the solution containing all o
 Copy paste this in `SolidColor.h`
 ```
 #pragma once
-#include "../api/Source.h"
+#include <FFGLSDK.h>
 class SolidColor: public Source
 {
 public:
