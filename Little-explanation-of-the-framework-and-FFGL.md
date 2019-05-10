@@ -3,7 +3,7 @@ You should now know how to compile and have basic understanding of how this fram
 
 Visual studio allows you to attach itself to a process. It will then be able to trigger breakpoint and have a nice variable explorer (that you can find in the bottom left windows of VS named `Autos`). If your shader fails to compile, an error message describing why will be displayed in the `Output` windows in the bottom right of VS.
 
-It is a good idea to put a breakpoint at the line 43 of `Plugin.cpp` 
+It is a good idea to put a breakpoint at the line 20 of `Plugin.cpp` 
 ```
 if( !shader.Compile( vertexShaderCode, fragmentShaderCode ) )
 ```
